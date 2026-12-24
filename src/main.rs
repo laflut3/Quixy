@@ -3,6 +3,7 @@
 
 use core::panic::PanicInfo;
 
+// SAFETY: this kernel binary has one entry point and must export its stable linker name.
 #[unsafe(no_mangle)]
 pub extern "C" fn _start() -> ! {
   loop {
