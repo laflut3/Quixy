@@ -6,4 +6,19 @@ description = "An early-stage kernel project written in Rust"
 license = "MIT"
 repository = "https://github.com/laflut3/Quixy"
 
+[lib]
+path = "host/lib.rs"
+
+[[bin]]
+name = "quixy-kernel"
+path = "host/main.rs"
+
+[[bin]]
+name = "quixy-kernel-baremetal"
+path = "src/main.rs"
+required-features = ["baremetal"]
+
+[features]
+baremetal = []
+
 [dependencies]
