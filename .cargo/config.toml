@@ -1,0 +1,2 @@
+[alias]
+build-kernel = "build --bin quixy-kernel-baremetal --features baremetal --target x86_64-unknown-none"
